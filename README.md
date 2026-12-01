@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
+| [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2325-decode-the-message](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/2325-decode-the-message) |
 | [2409-count-days-spent-together](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/2409-count-days-spent-together) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/1636-sort-array-by-increasing-frequency) |
+| [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2367-number-of-arithmetic-triplets](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/2367-number-of-arithmetic-triplets) |
@@ -171,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/0238-product-of-array-except-self) |
 | [1352-product-of-the-last-k-numbers](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/1352-product-of-the-last-k-numbers) |
+| [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [3364-minimum-positive-sum-subarray](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3364-minimum-positive-sum-subarray) |
 ## Sliding Window
 |  |
