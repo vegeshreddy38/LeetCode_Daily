@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1636-sort-array-by-increasing-frequency](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/1636-sort-array-by-increasing-frequency) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2295-replace-elements-in-an-array](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/2295-replace-elements-in-an-array) |
 | [2325-decode-the-message](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/2325-decode-the-message) |
 | [2367-number-of-arithmetic-triplets](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/2367-number-of-arithmetic-triplets) |
 | [2418-sort-the-people](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/2418-sort-the-people) |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2256-minimum-average-difference](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/2295-replace-elements-in-an-array) |
 | [2367-number-of-arithmetic-triplets](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/2367-number-of-arithmetic-triplets) |
 | [2418-sort-the-people](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/2418-sort-the-people) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -198,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/2295-replace-elements-in-an-array) |
 ## Design
 |  |
 | ------- |
