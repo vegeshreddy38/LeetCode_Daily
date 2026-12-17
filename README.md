@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/0032-longest-valid-parentheses) |
+| [0500-keyboard-row](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/0500-keyboard-row) |
 | [0804-unique-morse-code-words](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/0804-unique-morse-code-words) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0500-keyboard-row](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/0500-keyboard-row) |
 | [0804-unique-morse-code-words](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/0804-unique-morse-code-words) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1357-apply-discount-every-n-orders](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/1357-apply-discount-every-n-orders) |
@@ -96,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/0238-product-of-array-except-self) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0500-keyboard-row](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/0500-keyboard-row) |
 | [0804-unique-morse-code-words](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/0804-unique-morse-code-words) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1352-product-of-the-last-k-numbers](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/1352-product-of-the-last-k-numbers) |
