@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [1859-sorting-the-sentence](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/1859-sorting-the-sentence) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2103-rings-and-rods](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/2103-rings-and-rods) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -157,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0027-remove-element](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/0027-remove-element) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2367-number-of-arithmetic-triplets](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/2367-number-of-arithmetic-triplets) |
 | [3983-subsequence-after-one-replacement](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
