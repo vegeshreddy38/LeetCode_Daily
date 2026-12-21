@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3280-convert-date-to-binary](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3280-convert-date-to-binary) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3602-hexadecimal-and-hexatrigesimal-conversion](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3602-hexadecimal-and-hexatrigesimal-conversion) |
+| [3941-password-strength](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3941-password-strength) |
 | [3983-subsequence-after-one-replacement](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3668-restore-finishing-order](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3668-restore-finishing-order) |
+| [3941-password-strength](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3941-password-strength) |
 | [3945-digit-frequency-score](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3945-digit-frequency-score) |
 ## Math
 |  |
