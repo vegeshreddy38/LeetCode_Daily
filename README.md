@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3146-permutation-difference-between-two-strings](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3146-permutation-difference-between-two-strings) |
 | [3280-convert-date-to-binary](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3280-convert-date-to-binary) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3541-find-most-frequent-vowel-and-consonant) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3602-hexadecimal-and-hexatrigesimal-conversion](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3602-hexadecimal-and-hexatrigesimal-conversion) |
 | [3941-password-strength](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3941-password-strength) |
 | [3983-subsequence-after-one-replacement](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3983-subsequence-after-one-replacement) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3164-find-the-number-of-good-pairs-ii](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3164-find-the-number-of-good-pairs-ii) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3541-find-most-frequent-vowel-and-consonant) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3668-restore-finishing-order](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3668-restore-finishing-order) |
 | [3941-password-strength](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3941-password-strength) |
 | [3945-digit-frequency-score](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3945-digit-frequency-score) |
@@ -141,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3541-find-most-frequent-vowel-and-consonant) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
 |  |
 | ------- |
@@ -148,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -176,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2418-sort-the-people](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/2418-sort-the-people) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/2747-count-zero-request-servers) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Indexed Tree
