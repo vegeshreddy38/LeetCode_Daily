@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3602-hexadecimal-and-hexatrigesimal-conversion](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3602-hexadecimal-and-hexatrigesimal-conversion) |
+| [3894-traffic-signal-color](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3894-traffic-signal-color) |
 | [3921-score-validator](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3921-score-validator) |
 | [3941-password-strength](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3941-password-strength) |
 | [3983-subsequence-after-one-replacement](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3983-subsequence-after-one-replacement) |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3894-traffic-signal-color](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3894-traffic-signal-color) |
 | [3945-digit-frequency-score](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3945-digit-frequency-score) |
 ## Dynamic Programming
 |  |
@@ -235,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/2295-replace-elements-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3894-traffic-signal-color) |
 | [3921-score-validator](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/3921-score-validator) |
 ## Design
 |  |
