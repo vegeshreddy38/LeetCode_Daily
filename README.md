@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [1859-sorting-the-sentence](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/1859-sorting-the-sentence) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/2042-check-if-numbers-are-ascending-in-a-sentence) |
 | [2103-rings-and-rods](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/2103-rings-and-rods) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/vegeshreddy38/LeetCode_Daily/tree/master/2243-calculate-digit-sum-of-a-string) |
